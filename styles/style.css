@@ -29,10 +29,11 @@ nav ul {
     align-items: center;
     background-color: var(--highlight-color);
     color: var(--dark-text-color);
-    padding-left: 2pc;
-    padding-right: 2pc;
-    border-radius: 50%;
+    padding-left: 4pc;
+    padding-right: 4pc;
+    border-radius: 25px 25px 25px 25px;
     /* top right bottom left */
+    margin: 0 0 8pc 0;
 }
 
 .nav-item {
